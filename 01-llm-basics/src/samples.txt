@@ -1,0 +1,4 @@
+The delivery was delayed by two days because the warehouse ran out of packaging materials.
+Доставка задержалась на два дня, потому что на складе закончились упаковочные материалы.
+public async Task<IActionResult> Get(int id) => Ok(await _service.FindAsync(id));
+{"orderId": 10452, "status": "shipped", "items": [{"sku": "A-17", "qty": 2}]}
